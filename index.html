@@ -1,50 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bydand: Household Contacts — Privacy Policy</title>
-<link rel="icon" type="image/png" href="favicon-192.png">
+<link rel="icon" href="favicon-192.png">
 <style>
-  :root { color-scheme: light dark; --bg:#ffffff; --fg:#14202b; --muted:#506172; --accent:#0f766e; --rule:#d7dee6; --splash-bg:#ffffff; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0a0e15; --fg:#e8eef4; --muted:#9aa9b9; --accent:#2dd4bf; --rule:#1c2a3a; --splash-bg:#0a0e15; } }
-  html { background: var(--bg); }
-  body { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; background: var(--bg); color: var(--fg);
-         font: 16px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  img.logo { width: 72px; height: 72px; border-radius: 16px; display: block; margin: 0 0 16px; }
-  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 4px; }
-  h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--accent); }
-  p, li { margin: .5rem 0; }
-  ul { padding-left: 1.3rem; }
-  .updated { color: var(--muted); margin: 0 0 1.2rem; }
-  .callout { border-left: 4px solid var(--accent); padding: .6rem 1rem; margin: 1rem 0; background: color-mix(in srgb, var(--accent) 8%, transparent); }
+  :root {
+    --bg: #ffffff;
+    --text: #1d232b;
+    --muted: #55606d;
+    --accent: #0b5cad;
+    --rule: #d9dee4;
+    --callout: #eef4fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161b;
+      --text: #e6e9ed;
+      --muted: #a2adba;
+      --accent: #7db7ee;
+      --rule: #2b333c;
+      --callout: #19222c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+  }
+  .logo {
+    display: block;
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.25;
+    margin: 0 0 0.4rem;
+  }
+  h2 {
+    font-size: 1.3rem;
+    line-height: 1.3;
+    margin: 2.4rem 0 0.6rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+  }
+  p, ul { margin: 0.8rem 0; }
+  ul { padding-left: 1.4rem; }
+  li { margin: 0.35rem 0; }
+  .updated { color: var(--muted); margin: 0 0 1.4rem; }
+  .callout {
+    background: var(--callout);
+    border-left: 4px solid var(--accent);
+    padding: 0.9rem 1.1rem;
+    border-radius: 0 8px 8px 0;
+    margin: 1.2rem 0;
+  }
   a { color: var(--accent); }
-  footer { margin-top: 2.5rem; color: var(--muted); font-size: .9rem; }
-
-  /* Splash screen: follows the light or dark setting, fades out after 1.4 seconds */
-  #splash-screen { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: var(--splash-bg);
-                   display: flex; justify-content: center; align-items: center; z-index: 9999;
-                   transition: opacity 0.8s ease, visibility 0.8s ease; overflow: hidden; }
-  #splash-logo { width: 50vw; max-width: 192px; height: auto; object-fit: contain; border-radius: 12%;
-                 box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); animation: smoothForwardZoom 1.4s linear forwards; }
-  @keyframes smoothForwardZoom { 0% { transform: scale(0.65); opacity: 0.3; } 100% { transform: scale(1.15); opacity: 1; } }
-  #splash-screen.fade-out { opacity: 0; visibility: hidden; }
-  @media (scripting: none) { #splash-screen { display: none; } }
-  @media (prefers-reduced-motion: reduce) { #splash-logo { animation: none; } #splash-screen { transition: none; } }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  footer { margin-top: 3rem; color: var(--muted); }
 </style>
 </head>
 <body>
-
-<!-- Splash Screen Overlay -->
-<div id="splash-screen">
-  <img src="favicon-192.png" alt="Bydand logo" id="splash-logo">
-</div>
+<main>
 
 <img class="logo" src="favicon-192.png" alt="Bydand logo">
-<h1>Bydand: Household Contacts — Privacy Policy</h1>
-<p class="updated">Last updated: November 25, 2026</p>
 
-<p class="callout"><strong>In short: your information stays on your device.</strong> Bydand does not have a server, does not collect your data, and does not share your data with anyone, because there is nowhere for that data to go except the phone you typed it into. The only times the app reaches outside your phone are a few things you choose to tap, listed under “Links, calls, texts, and text scanning” below.</p>
+<h1>Bydand: Household Contacts — Privacy Policy</h1>
+<p class="updated">Last updated: December 7, 2026</p>
+
+<div class="callout">
+<p><strong>In short: your information stays on your device.</strong> Bydand does not have a server, does not collect your data, and does not share your data with anyone, because there is nowhere for that data to go except the phone you typed it into. The only times the app reaches outside your phone are a few things you choose to tap, listed under “Links, calls, texts, and text scanning” and “Backups and sharing” below.</p>
+</div>
 
 <h2>What information the app handles</h2>
 <p>Bydand is a personal organizer for household contacts and essentials. Depending on how you choose to use it, the app may store information you enter yourself, such as:</p>
@@ -82,6 +122,7 @@
 
 <h2>Backups and sharing</h2>
 <p>Bydand includes an Export feature that lets you save a backup file of your information, which you can optionally protect with a passcode. You can also save your Household Contact Card as a picture, or print it. These files are created and stored entirely under your control, for example saved to your device or shared through your phone's own Share menu (such as email or text message) if you choose to send one to a family member. Bydand itself does not send these files anywhere; how and whether you share them is entirely up to you.</p>
+<p><strong>Sharing with a house sitter.</strong> The “Share with house sitter” button builds a plain-text summary of only the sections you tick: your household contacts and your utilities and services. Photos, account numbers, insurance details, school information, and Auto Club information are never included. The summary appears on your screen first, and you can edit it before anything is sent. You then send it yourself using your phone's own Share menu, or copy it and paste it into a message. Bydand does not send the summary anywhere, and how and whether you share it is entirely up to you.</p>
 
 <h2>Changes from earlier versions</h2>
 <p>Earlier versions of Bydand (before version 1.4.0) included emergency, medical, and location features. Those features have been removed. When you update, the app deletes any previously saved Medical ID information from your device. If you made an Export backup with an earlier version, any medical information inside that file is ignored when you import it into the current version.</p>
@@ -90,7 +131,7 @@
 <p>Bydand does not display advertising, does not use third-party analytics or tracking tools, and does not sell or share information with advertisers or data brokers, because it does not collect information in the first place.</p>
 
 <h2>Third parties</h2>
-<p>Bydand does not integrate with third-party services that would receive your information, other than the tap-initiated features listed above. Any sharing that happens (for example, sending an exported backup file by email) is initiated by you, using your device's own apps, and is governed by that app's own privacy practices rather than Bydand's.</p>
+<p>Bydand does not integrate with third-party services that would receive your information, other than the tap-initiated features listed above. Any sharing that happens (for example, sending an exported backup file or a house sitter summary by email or text message) is initiated by you, using your device's own apps, and is governed by that app's own privacy practices rather than Bydand's.</p>
 
 <h2>Deleting your information</h2>
 <p>Because your information is stored only on your device, you can delete it at any time by removing entries inside the app, clearing the app's storage in your phone's settings, or uninstalling the app. The developer holds no copy and cannot delete anything on your behalf.</p>
@@ -110,16 +151,10 @@
 <h2>Contact</h2>
 <p>Questions about this privacy policy can be directed to: <a href="mailto:bydandapp@gmail.com"><strong>bydandapp@gmail.com</strong></a></p>
 
-<footer>Bydand: Household Contacts</footer>
+<footer>
+<p>Bydand: Household Contacts</p>
+</footer>
 
-<script>
-  setTimeout(function () {
-    var splash = document.getElementById('splash-screen');
-    if (splash) { splash.classList.add('fade-out'); }
-  }, 1400);
-</script>
-
+</main>
 </body>
 </html>
-
-
